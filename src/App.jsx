@@ -8,6 +8,7 @@ import Navbar from "./components/Navbar"
 import Philosopy from "./components/Philosopy"
 import Services from "./components/Services"
 import Team from "./components/Team"
+import { Analytics } from "@vercel/analytics/react"
 
 
 
@@ -17,6 +18,7 @@ const App = () => {
   return (
     <div className=" bg-[#090319] justify-center flex flex-col">
       {/* <div className="max-w-[1600px]"> */}
+      <Analytics/>
       <Navbar />
       <Hero />
       <About />
