@@ -17,7 +17,6 @@ const App = () => {
   
   return (
     <div className=" bg-[#090319] justify-center flex flex-col">
-      {/* <div className="max-w-[1600px]"> */}
       <Analytics/>
       <Navbar />
       <Hero />
@@ -27,8 +26,8 @@ const App = () => {
       <Team />
       <Philosopy />
       <Contact />
-      <Blogs /> 
-<Footer />  
+      {/* <Blogs />  */}
+    <Footer />  
 {/* </div> */}
     </div>
   );
