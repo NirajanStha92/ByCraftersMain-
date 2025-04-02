@@ -7,7 +7,7 @@ const Footer = () => {
     
     <div className='flex flex-col items-center bg-[#00000f] border-t border-gray-700'>
     <div className='bg-[#00000f] w-full max-w-6xl text-white px-6  flex flex-col  py-10 '>
-      <h1 className='font-[700] text-[23.83px]'>Bycrafters</h1>
+      <h1 className='font-[700] text-[23.83px] flex'> <img src="/footerlogo.png" alt=""  className="h-10 md:h-14"/> </h1>
       <p className='font-[400] text-[16.95px] text-gray-500'>
         Boost your business: Contact Us
       </p>

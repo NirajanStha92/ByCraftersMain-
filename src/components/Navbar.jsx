@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import logo from '../assets/images/Layer_1.png';
+// import logo from '../assets/images/Layer_1.png';
 import { menuItems, socialMediaLinks } from '../data/data';
 
 const Navbar = () => {
@@ -16,7 +16,7 @@ const Navbar = () => {
           {/* Logo section */}
           <div className='flex items-center'>
             <div className='logo flex items-center gap-2 pr-2'>
-              <img src={logo} alt='Logo' className='h-10 md:h-14' />
+              <img src={'/logo.png'} alt='Logo' className='h-10 md:h-14' />
               <div className='logo-text font-bold text-xl md:text-xl'>
                 <span className='text-[#d399f7]'>
                   bycraft<span className='text-[#964ed1]'>ers</span>

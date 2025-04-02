@@ -82,7 +82,7 @@ const ContactForm = () => {
                     type="tel"
                     id="phone"
                     placeholder="+977 981234586"
-                    className="w-full p-3 border border-gray-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500"
+                    className="w-full p-3 border border-gray-600 rounded-r-lg focus:outline-none focus:ring-2 focus:ring-purple-500"
                   />
                   </div>
                 </div>
@@ -91,7 +91,7 @@ const ContactForm = () => {
                   <input
                     type="checkbox"
                     id="terms"
-                    className="mt-1 h-4 w-4 text-purple-600 border-gray-300 rounded focus:ring-purple-500"
+                    className="mt-1 h-4 w-4 text-purple-600 border-gray-300 rounded-r-lg focus:ring-purple-500"
                   />
                   <label htmlFor="terms" className="text-xs text-gray-600">
                     Submitting the form means you're okay with our{" "}
