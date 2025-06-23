@@ -34,7 +34,7 @@ const Hero = () => {
               letterSpacing: '0.01em',
             }}
           >
-            <span className="bg-yellow-600 text-white px-4 py-1 rounded-lg relative flex items-center shadow-lg text-xs md:text-sm">
+            <span className="bg-[#fffd8d] text-white px-4 py-1 rounded-lg relative flex items-center shadow-lg text-xs md:text-sm">
               {label.text}
               <span className="ml-2 w-0 h-0 border-t-4 border-b-4 border-l-6 border-t-transparent border-b-transparent border-l-blue-500" />
             </span>
