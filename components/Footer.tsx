@@ -21,7 +21,7 @@ const Footer = () => {
           <div className="flex flex-col items-start">
             <h3 className="font-semibold mb-3 text-gray-900">Services</h3>
             <ul className="space-y-2">
-              <li><Link href="#" className="text-gray-600 text-sm hover:text-blue-600">Web & Developmen</Link></li>
+              <li><Link href="#" className="text-gray-600 text-sm hover:text-blue-600">Web Design & Development</Link></li>
               <li><Link href="#" className="text-gray-600 text-sm hover:text-blue-600">UI/UX Design</Link></li>
               <li><Link href="#" className="text-gray-600 text-sm hover:text-blue-600">AI Integration</Link></li>
               <li><Link href="#" className="text-gray-600 text-sm hover:text-blue-600">Digital Marketing</Link></li>

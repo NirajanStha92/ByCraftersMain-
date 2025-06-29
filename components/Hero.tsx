@@ -34,7 +34,7 @@ const Hero = () => {
               letterSpacing: '0.01em',
             }}
           >
-            <span className="bg-[#fffd8d] text-white px-4 py-1 rounded-lg relative flex items-center shadow-lg text-xs md:text-sm">
+            <span className="bg-[#fffd8d] text-black px-4 py-1 rounded-lg relative flex items-center shadow-lg text-xs md:text-sm">
               {label.text}
               <span className="ml-2 w-0 h-0 border-t-4 border-b-4 border-l-6 border-t-transparent border-b-transparent border-l-blue-500" />
             </span>
@@ -53,9 +53,9 @@ const Hero = () => {
             <Link href={"/contact"}><button className="bg-blue-600 text-white font-semibold px-8 py-2.5 rounded-full shadow-md hover:bg-blue-700 transition text-base min-w-[140px]">
               Contact Us
             </button></Link>
-            <Link href={"/works"}>
+            <Link href={"/services"}>
             <button className="bg-white text-blue-600 border border-blue-600 font-semibold px-8 py-2.5 rounded-full shadow-md hover:bg-blue-50 transition text-base flex items-center justify-center gap-2 min-w-[150px]">
-              View projects
+              View Services
               <span className="inline-flex w-6 h-6 bg-blue-600 rounded-full items-center justify-center ml-1">
                 <svg width="16" height="16" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <path d="M4 7H10M10 7L7 4M10 7L7 10" stroke="#fff" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>

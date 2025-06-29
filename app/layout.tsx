@@ -8,8 +8,7 @@ const inter = Inter({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
   title: "ByCrafters - Transform Your Ideas into Reality",
-  description: "Empowering small businesses with custom websites, apps, and AI-driven solutions.",
-    generator: 'v0.dev'
+  description: "Empowering small businesses with custom websites, apps, and AI-driven solutions."
 }
 
 export default function RootLayout({
