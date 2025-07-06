@@ -100,6 +100,7 @@ const BlogPage = () => {
         </div>
         {/* Load More Button */}
         <div className="flex justify-center mt-10">
+          {/** biome-ignore lint/a11y/useButtonType: <explanation> */}
           <button className="flex items-center gap-2 bg-blue-600 text-white px-8 py-2 rounded-full font-semibold shadow hover:bg-blue-700 transition">
             Load more <span className="w-3 h-3 bg-white rounded-full inline-block" />
           </button>

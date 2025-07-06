@@ -1,9 +1,9 @@
 'use client'
-import { Instagram, Linkedin, PhoneCall, Menu } from 'lucide-react'
-import Link from 'next/link'
-import React, { useState } from 'react'
+import { Facebook, Instagram, Linkedin, Menu, PhoneCall } from 'lucide-react'
 import Image from 'next/image'
+import Link from 'next/link'
 import { usePathname } from 'next/navigation'
+import { useState } from 'react'
 
 const Navbar = () => {
   const [mobileOpen, setMobileOpen] = useState(false)
@@ -44,18 +44,22 @@ const Navbar = () => {
 
             {/* Social Icons */}
             <div className="hidden md:flex items-center space-x-4 ml-4">
-              <Link href="#" aria-label="Instagram">
+              <Link href="https://www.instagram.com/_bycrafters/" aria-label="Instagram" target='_blank'>
                 <Instagram className="h-5 w-5 text-gray-600" />
               </Link>
               <Link href="#" aria-label="WhatsApp">
                 <PhoneCall className="h-5 w-5 text-gray-600" />
               </Link>
-              <Link href="#" aria-label="LinkedIn">
+              <Link href="https://www.linkedin.com/in/bycrafters-tech-031841372" target='_blank' aria-label="LinkedIn">
                 <Linkedin className="h-5 w-5 text-gray-600" />
+              </Link>
+              <Link href="https://www.facebook.com/people/ByCrafters-Tech/61577695512927/" target='_blank' aria-label="facebook">
+                <Facebook className="h-5 w-5 text-gray-600" />
               </Link>
             </div>
 
             {/* Hamburger for Mobile */}
+            {/** biome-ignore lint/a11y/useButtonType: <explanation> */}
             <button className="md:hidden flex items-center ml-2" onClick={() => setMobileOpen(!mobileOpen)} aria-label="Open menu">
               <Menu className="h-7 w-7 text-gray-700" />
             </button>
