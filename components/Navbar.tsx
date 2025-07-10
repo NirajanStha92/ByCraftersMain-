@@ -47,7 +47,7 @@ const Navbar = () => {
               <Link href="https://www.instagram.com/_bycrafters/" aria-label="Instagram" target='_blank'>
                 <Instagram className="h-5 w-5 text-gray-600" />
               </Link>
-              <Link href="#" aria-label="WhatsApp">
+              <Link href="tel:+19166629684" aria-label="WhatsApp">
                 <PhoneCall className="h-5 w-5 text-gray-600" />
               </Link>
               <Link href="https://www.linkedin.com/in/bycrafters-tech-031841372" target='_blank' aria-label="LinkedIn">
@@ -83,14 +83,37 @@ const Navbar = () => {
                   pathname === '/contact' ? 'text-gray-800 bg-gray-100 border border-gray-200 shadow-inner' : 'text-gray-500 hover:bg-gray-100'
                 }`}>Contact Us</Link>
                 <div className="flex items-center space-x-4 pt-2 border-t w-full mt-2">
-                  <Link href="#" aria-label="Instagram">
+                  {/* <Link href="https://www.instagram.com/_bycrafters" target='_blank' aria-label="Instagram">
                     <Instagram className="h-5 w-5 text-gray-600" />
                   </Link>
-                  <Link href="#" aria-label="WhatsApp">
+                  <Link href="tel:+19166629684" target='_blank' aria-label="WhatsApp">
                     <PhoneCall className="h-5 w-5 text-gray-600" />
                   </Link>
-                  <Link href="#" aria-label="LinkedIn">
+                  <Link href="https://www.linkedin.com/in/bycrafters-tech-031841372" target='_blank' aria-label="LinkedIn">
                     <Linkedin className="h-5 w-5 text-gray-600" />
+                  </Link> */}
+                  <Link 
+                    href="https://www.instagram.com/_bycrafters" 
+                    target='_blank' 
+                    aria-label="Instagram"
+                    className="p-3 hover:bg-gray-100 rounded-xl transition"
+                  >
+                    <Instagram className="h-6 w-6 text-gray-600" />
+                  </Link>
+                  <Link 
+                    href="tel:+19166629684" 
+                    aria-label="WhatsApp"
+                    className="p-3 hover:bg-gray-100 rounded-xl transition"
+                  >
+                    <PhoneCall className="h-6 w-6 text-gray-600" />
+                  </Link>
+                  <Link 
+                    href="https://www.linkedin.com/in/bycrafters-tech-031841372" 
+                    target='_blank' 
+                    aria-label="LinkedIn"
+                    className="p-3 hover:bg-gray-100 rounded-xl transition"
+                  >
+                    <Linkedin className="h-6 w-6 text-gray-600" />
                   </Link>
                 </div>
               </div>
