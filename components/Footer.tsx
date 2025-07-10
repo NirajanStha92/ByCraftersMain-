@@ -45,9 +45,6 @@ const Footer = () => {
               <Link href="https://www.facebook.com/people/ByCrafters-Tech/61577695512927/" aria-label="Twitter" target='_blank' className="h-8 w-8 rounded-full border border-gray-300 flex items-center justify-center bg-white hover:bg-blue-50 transition">
                 <Facebook className="h-4 w-4 text-gray-600" />
               </Link>
-              {/* <Link href="#" aria-label="Globe" target='_blank' className="h-8 w-8 rounded-full border border-gray-300 flex items-center justify-center bg-white hover:bg-blue-50 transition">
-                <Globe className="h-4 w-4 text-gray-600" />
-              </Link> */}
             </div>
           </div>
         </div>
