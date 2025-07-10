@@ -27,7 +27,7 @@ const Navbar = () => {
                 { name: "Home", path: "/" },
                 { name: "Services", path: "/services" },
                 // { name: "Works", path: "/works" },
-                // { name: "Blog", path: "/blog" },
+                { name: "Blog", path: "/blog" },
                 { name: "Contact", path: "/contact" }
               ].map((item) => (
                 <Link
@@ -73,9 +73,9 @@ const Navbar = () => {
                 <Link href="/services" className={`font-medium px-4 py-2 rounded-full w-full text-left ${
                   pathname === '/services' ? 'text-gray-800 bg-gray-100 border border-gray-200 shadow-inner' : 'text-gray-500 hover:bg-gray-100'
                 }`}>Services</Link>
-                <Link href="/works" className={`font-medium px-4 py-2 rounded-full w-full text-left ${
+                {/* <Link href="/works" className={`font-medium px-4 py-2 rounded-full w-full text-left ${
                   pathname === '/works' ? 'text-gray-800 bg-gray-100 border border-gray-200 shadow-inner' : 'text-gray-500 hover:bg-gray-100'
-                }`}>Works</Link>
+                }`}>Works</Link> */}
                 <Link href="/blog" className={`font-medium px-4 py-2 rounded-full w-full text-left ${
                   pathname === '/blog' ? 'text-gray-800 bg-gray-100 border border-gray-200 shadow-inner' : 'text-gray-500 hover:bg-gray-100'
                 }`}>Blog</Link>
