@@ -1,9 +1,58 @@
+'use client'
 import Navbar from '@/components/Navbar'
-import React from 'react'
+import React, { useState } from 'react'
 import Image from 'next/image'
 import Footer from '@/components/Footer'
 
 const ContactPage = () => {
+  const [form, setForm] = useState({
+      name: "",
+      email: "",
+      message: "",
+      service: "",
+      phoneNumber: "",
+    });
+  
+    const [loading, setLoading] = useState(false);
+  
+    const handleChange = (e: any) => {
+      setForm({ ...form, [e.target.name]: e.target.value });
+    };
+  
+    const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
+      // console.log(form);
+      e.preventDefault();
+      setLoading(true);
+  
+      try {
+        const response = await fetch("/api/contact", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify(form),
+        });
+        console.log("the response is", response);
+        if (response.ok) {
+          const data = await response.json();
+          setForm({
+            name: "",
+            email: "",
+            message: "",
+            service: "",
+            phoneNumber: "",
+          });
+          alert(data.message);
+        } else {
+          const data = await response.json();
+          alert(data.message);
+        }
+      } catch (error) {
+        alert("An error occurred while sending the email");
+      } finally {
+        setLoading(false);
+      }
+    };
   return (
     <main className="min-h-screen bg-white">
       <Navbar />
@@ -26,11 +75,14 @@ const ContactPage = () => {
             Contact <span className="text-[#1D7BF6]">Us.</span>
           </h1>
 
-          <form className="space-y-5">
+          <form className="space-y-5" onSubmit={handleSubmit}>
             {/* Company Input */}
             <div>
               <input 
                 type="text" 
+                name='name'
+                value={form.name}
+                onChange={handleChange}
                 placeholder="Company Name" 
                 className="w-full h-12 px-5 rounded-2xl border border-[#E5E7EB] text-sm focus:outline-none focus:border-[#1D7BF6] transition-colors placeholder-[#9CA3AF]"
               />
@@ -40,6 +92,9 @@ const ContactPage = () => {
             <div>
               <input 
                 type="email" 
+                name='email'
+                value={form.email}
+                onChange={handleChange}
                 placeholder="Enter your email" 
                 className="w-full h-12 px-5 rounded-2xl border border-[#E5E7EB] text-sm focus:outline-none focus:border-[#1D7BF6] transition-colors placeholder-[#9CA3AF]"
               />
@@ -49,6 +104,9 @@ const ContactPage = () => {
             <div>
               <input 
                 type="tel" 
+                name='phoneNumber'
+                value={form.phoneNumber}
+                onChange={handleChange}
                 placeholder="Phone Number" 
                 className="w-full h-12 px-5 rounded-2xl border border-[#E5E7EB] text-sm focus:outline-none focus:border-[#1D7BF6] transition-colors placeholder-[#9CA3AF]"
               />
@@ -56,11 +114,7 @@ const ContactPage = () => {
 
             {/* Terms Checkbox */}
             <div className="flex items-start gap-3 mt-2">
-              <input 
-                type="checkbox" 
-                id="terms" 
-                className="mt-1 h-4 w-4 rounded border-gray-300 text-[#1D7BF6] focus:ring-[#1D7BF6] cursor-pointer"
-              />
+             
               <label htmlFor="terms" className="text-xs text-[#6B7280] leading-5">
                 By submitting this form you agree to our{' '}
                 <a href="#" className="text-[#1D7BF6]">terms and conditions</a>
@@ -74,7 +128,7 @@ const ContactPage = () => {
               type="submit" 
               className="w-full bg-[#1D7BF6] text-white text-sm font-medium h-12 rounded-2xl hover:bg-[#1A6FE0] transition-colors mt-2"
             >
-              Submit
+              {loading ? "Sending..." : "Submit"}
             </button>
           </form>
         </div>

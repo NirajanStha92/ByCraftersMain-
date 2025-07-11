@@ -10,11 +10,11 @@ export async function POST(req: NextRequest) {
     const result = await sendEmail({
       sender: {
         name: "Customer",
-        address: process.env.USER?.toString() ?? "badb44076@gmail.com",
+        address: process.env.USER?.toString() || "badb44076@gmail.com", // Use authenticated user as sender
       },
       receiver: {
-        name: "Nimesh Regmi",
-        address: "regminimesh7@gmail.com",
+        name: "ByCrafters.com",
+        address: "bycraftersllc@gmail.com",
       },
       name,
       email,
@@ -22,7 +22,7 @@ export async function POST(req: NextRequest) {
       message,
       service,
     });
-
+    console.log("Email send result:", result);
     if (result.accepted) {
       return NextResponse.json({ message: "Email sent successfully" });
     } else {
@@ -32,9 +32,9 @@ export async function POST(req: NextRequest) {
       );
     }
   } catch (error: any) {
-    console.error("Error sending email:", error);
+    console.error("Error sending email:", error); // Log full error for debugging
     return NextResponse.json(
-      { message: "Failed to send email", error: error.message },
+      { message: "Failed to send email", error: error?.message || error },
       { status: 500 }
     );
   }
