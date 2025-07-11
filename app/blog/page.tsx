@@ -9,7 +9,7 @@ export const revalidate = 86400;
 // Mark this page as statically generated
 export const dynamic = 'force-static';
 
-// This will throw an error during build if posts can't be fetched
+
 export default async function BlogPage() {
   // Fetch posts - this will throw an error if it fails
   const posts = await getMediumPosts();
