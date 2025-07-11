@@ -1,6 +1,8 @@
 'use client'
+// biome-ignore assist/source/organizeImports: <explanation>
 import Navbar from '@/components/Navbar'
-import React, { useState } from 'react'
+import type React from 'react'
+import { useState } from 'react'
 import Image from 'next/image'
 import Footer from '@/components/Footer'
 
@@ -117,8 +119,10 @@ const ContactPage = () => {
              
               <label htmlFor="terms" className="text-xs text-[#6B7280] leading-5">
                 By submitting this form you agree to our{' '}
+                {/** biome-ignore lint/a11y/useValidAnchor: <explanation> */}
                 <a href="#" className="text-[#1D7BF6]">terms and conditions</a>
                 {' '}and{' '}
+                {/** biome-ignore lint/a11y/useValidAnchor: <explanation> */}
                 <a href="#" className="text-[#1D7BF6]">privacy policy</a>
               </label>
             </div>
