@@ -20,20 +20,20 @@ const Footer = () => {
           <div className="flex flex-col items-start">
             <h3 className="font-semibold mb-3 text-gray-900">Services</h3>
             <ul className="space-y-2">
-              <li><Link href="#" className="text-gray-600 text-sm hover:text-blue-600">Web Design & Development</Link></li>
-              <li><Link href="#" className="text-gray-600 text-sm hover:text-blue-600">UI/UX Design</Link></li>
-              <li><Link href="#" className="text-gray-600 text-sm hover:text-blue-600">AI Integration</Link></li>
-              <li><Link href="#" className="text-gray-600 text-sm hover:text-blue-600">Digital Marketing</Link></li>
-              <li><Link href="#" className="text-gray-600 text-sm hover:text-blue-600">Custom Digital Solution</Link></li>
+              <li>Web Design & Development</li>
+              <li>UI/UX Design</li>
+              <li>AI Integration</li>
+              <li>Digital Marketing</li>
+              <li>Custom Digital Solution</li>
             </ul>
           </div>
           {/* Right: Business Features + Socials */}
           <div className="flex flex-col items-start">
             <h3 className="font-semibold mb-3 text-gray-900">Business Features</h3>
             <ul className="space-y-2 mb-4">
-              <li><Link href="#" className="text-gray-600 text-sm hover:text-blue-600">Data-Based Chatbot Training</Link></li>
-              <li><Link href="#" className="text-gray-600 text-sm hover:text-blue-600">Model Fine-Tuning</Link></li>
-              <li><Link href="#" className="text-gray-600 text-sm hover:text-blue-600">Sales & Customer Service Smart Agents</Link></li>
+              <li>Data-Based Chatbot Training</li>
+              <li>Model Fine-Tuning</li>
+              <li>Sales & Customer Service Smart Agents</li>
             </ul>
             <div className="flex space-x-3 mt-2">
               <Link href="https://www.instagram.com/_bycrafters/" aria-label="Instagram" target='_blank' className="h-8 w-8 rounded-full border border-gray-300 flex items-center justify-center bg-white hover:bg-blue-50 transition">

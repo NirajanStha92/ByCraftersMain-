@@ -34,7 +34,7 @@ const AiIntegration = () => {
             <div className="w-full lg:w-[45%]">
               <div className="relative w-full h-[300px] lg:h-[400px] rounded-2xl overflow-hidden shadow-2xl">
                 <Image 
-                  src="/Mask group-4.png" 
+                  src="/AI.png" 
                   alt="AI Integration" 
                   fill
                   sizes="(max-width: 768px) 100vw, 45vw"
