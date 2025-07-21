@@ -17,7 +17,6 @@ export default function Home() {
         {/* Header/Navigation */}
         <Navbar />
 
-        {/* Hero Section - 100vh */}
         <Hero/>
 
         {/* About Us Section */}
